@@ -1,0 +1,481 @@
+/* =========================
+   SPLASH SCREEN
+========================= */
+
+.splash-screen {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    background: #1b5e20;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    animation: splashOut 1s ease forwards;
+    animation-delay: 3s;
+}
+
+
+/* Isi Splash */
+
+.splash-content {
+    text-align: center;
+    color: white;
+    animation: logoAnimation 1.5s ease;
+}
+
+
+/* Logo */
+
+.logo-circle {
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.3);
+}
+
+
+/* Judul */
+
+.splash-content h1 {
+    font-size: 45px;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+
+
+/* Subtitle */
+
+.splash-content p {
+    margin-top: 10px;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    opacity: 0.9;
+}
+
+
+/* Loading */
+
+.loading {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 30px;
+}
+
+.loading span {
+    width: 10px;
+    height: 10px;
+    background: white;
+    border-radius: 50%;
+    animation: loadingAnimation 1s infinite;
+}
+
+.loading span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.loading span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes logoAnimation {
+
+    0% {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+
+@keyframes loadingAnimation {
+
+    0%,
+    100% {
+        opacity: 0.3;
+        transform: translateY(0);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translateY(-8px);
+    }
+
+}
+
+
+/* Splash menghilang */
+
+@keyframes splashOut {
+
+    0% {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    100% {
+        opacity: 0;
+        visibility: hidden;
+    }
+
+}
+
+.nav {
+    background: black;
+    font-size: 20px;
+}
+
+.navbar-hijau {
+    background-color: rgb(134, 199, 38);
+}
+
+/* Warna tulisan normal */
+.navbar-hijau a {
+    color: white !important;
+    text-decoration: none;
+}
+
+/* Warna tulisan saat hover */
+.navbar-hijau a:hover {
+    color: #808080 !important;
+}
+
+/* Home yang sedang aktif */
+.navbar-hijau .nav-link.active {
+    color: white !important;
+}
+
+/* Home juga berubah abu-abu saat hover */
+.navbar-hijau .nav-link.active:hover {
+    color: #808080 !important;
+}
+
+.tengah {
+    margin-left: 285px;
+}
+
+.tengah img {
+    width: 15%;
+    color: white;
+}
+
+.gerak {
+    display: flex;
+    margin-top: 20px;
+}
+
+.gerak {
+    margin-top: 8px;
+}
+
+.besi {
+    display: flex;
+    margin-top: 20px;
+}
+
+.besi a {
+    text-decoration: none;
+    color: black;
+}
+
+.bese {
+    display: flex;
+    margin-top: 28px;
+    margin-left: 20px;
+}
+
+.bese a {
+    text-decoration: none;
+    color: black;
+}
+
+.besar img {
+    background: white;
+    border-radius: 40px;
+}
+
+.banner {
+    background: rgb(16, 123, 185);
+    background-size: cover;
+    padding-top: 10%;
+    padding-bottom: 25%;
+}
+
+.kata {
+    font-size: 65px;
+    color: white;
+    margin-bottom: 35px;
+}
+
+.gambar {
+    position: relative;
+}
+
+.gambar img {
+    width: 105%;
+    height: 160%;
+}
+
+.tulis {
+    position: absolute;
+    top: 110%;
+    left: 3%;
+    font-size: 33px;
+    color: white;
+    font-weight: bold;
+}
+
+.tulas {
+    display: flex;
+    position: absolute;
+    top: 135%;
+    left: 3%;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.tules {
+    position: absolute;
+    top: 110%;
+    left: 36%;
+    font-size: 33px;
+    color: white;
+    font-weight: bold;
+}
+
+.tulos {
+    display: flex;
+    position: absolute;
+    top: 135%;
+    left: 36%;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.tools {
+    position: absolute;
+    top: 110%;
+    left: 69.5%;
+    font-size: 33px;
+    color: white;
+    font-weight: bold;
+}
+
+.nulis {
+    position: absolute;
+    top: 135%;
+    left: 69.5%;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    display: flex;
+}
+
+.posisi {
+    margin-top: 85px;
+}
+
+.icon {
+    background: rgb(119, 119, 119);
+    background-size: cover;
+    padding-top: 5%;
+    padding-bottom: 4%;
+    margin-top: 100px;
+}
+
+.icon a {
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+}
+
+.icon p {
+    font-weight: bold;
+}
+
+a.tbl-selem:hover {
+    color: rgb(134, 199, 38);
+}
+
+a.tbl-hijau {
+    border: 1px solid rgb(134, 199, 38);
+    color: white;
+    padding: 10px;
+    padding-left: 18px;
+    padding-right: 18px;
+    border-radius: 15px;
+    background: rgb(134, 199, 38);
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+a.tbl-hijau:hover {
+    background: rgb(108, 161, 29);
+}
+
+.kartu {
+    padding-bottom: 10px;
+}
+
+.move {
+    margin-bottom: 20px;
+}
+
+a.tbl-green {
+    border: 1px solid rgb(134, 199, 38);
+    color: white;
+    padding: 10px;
+    padding-left: 18px;
+    padding-right: 18px;
+    border-radius: 15px;
+    background: rgb(134, 199, 38);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+a.tbl-green:hover {
+    background: rgb(108, 161, 29);
+}
+
+.ikon {
+    font-size: 120px;
+    margin-bottom: 17px;
+}
+
+.daun {
+    background: rgb(134, 199, 38);
+    background-size: cover;
+    padding-top: 5%;
+    padding-bottom: 4%;
+}
+
+.warna {
+    color: white;
+}
+
+.word {
+    margin-left: 10px;
+}
+
+.word a {
+    text-decoration: none;
+    color: black;
+}
+
+a.tbl-putih {
+    border: 1px solid white;
+    background: white;
+    padding: 10px 15px 10px 15px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: black;
+}
+
+a.tbl-putih:hover {
+    color: white;
+    background: green;
+    border: 1px solid green;
+}
+
+.teks {
+    margin-top: 130px;
+}
+
+.teks h2 {
+    font-weight: bold;
+}
+
+.teks p {
+    font-size: 23px;
+    line-height: 0.6;
+}
+
+.picture img {
+    width: 40%;
+}
+
+.menulis {
+    position: absolute;
+    top: 490%;
+    left: 32%;
+    font-size: 33px;
+    color: white;
+    font-weight: bold;
+}
+
+.ulas {
+    position: absolute;
+    top: 500%;
+    left: 32%;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.rock a {
+    text-decoration: none;
+    color: black;
+}
+
+a.tbl-merah {
+    border: 1px solid rgb(134, 199, 38);
+    background: rgb(134, 199, 38);
+    color: white;
+    padding: 8px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.berang {
+    background: rgb(16, 123, 185);
+    background-size: cover;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    margin-top: 50px;
+}
+
+.scrolling-text-container {
+    display: flex;
+    align-items: center;
+    background: rgb(134, 199, 38);
+    margin-top: 40px;
+    color: white;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.scrolling-text-container span {
+    position: relative;
+    display: inline-block;
+    flex-shrink: 0;
+    padding: 8px 20px;
+    background: rgb(16, 123, 185);
+    color: white;
+    clip-path: polygon(0 0, 50% 0, 100%, 0 100%);
+}
+
+
